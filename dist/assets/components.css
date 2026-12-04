@@ -449,6 +449,11 @@ div.kpModal[data-v-7a95eff8] {
   overflow-y: auto;
   border-radius: 12px;
 }
+@media (max-width: 960px) {
+div.kpModal[data-v-7a95eff8] {
+    padding: 30px 20px;
+}
+}
 div.kpModal.visible[data-v-7a95eff8] {
   display: block;
 }
@@ -468,9 +473,21 @@ div.kpModal button.close[data-v-7a95eff8] {
   cursor: pointer;
   padding: 0;
 }
+@media (max-width: 960px) {
+div.kpModal button.close[data-v-7a95eff8] {
+    top: 20px;
+    right: 20px;
+}
+}
 div.kpModal button.close img.closeIcon[data-v-7a95eff8] {
   width: 20px;
   height: 20px;
+}
+@media (max-width: 960px) {
+div.kpModal button.close img.closeIcon[data-v-7a95eff8] {
+    width: 11px;
+    height: 11px;
+}
 }
 div.kpModal div.formState[data-v-7a95eff8] {
   display: block;
@@ -480,6 +497,11 @@ div.kpModal div.formState[data-v-7a95eff8] {
 div.kpModal form[data-v-7a95eff8] {
   display: grid;
   grid-gap: 15px;
+}
+@media (max-width: 960px) {
+div.kpModal form[data-v-7a95eff8] {
+    grid-gap: 10px;
+}
 }
 div.kpModal form label input[type=text][data-v-7a95eff8],
 div.kpModal form label input[type=email][data-v-7a95eff8],
@@ -491,6 +513,13 @@ div.kpModal form label input[type=tel][data-v-7a95eff8] {
   padding: 13px 20px;
   font-weight: 400;
   font-size: 14px;
+}
+@media (max-width: 960px) {
+div.kpModal form label input[type=text][data-v-7a95eff8],
+  div.kpModal form label input[type=email][data-v-7a95eff8],
+  div.kpModal form label input[type=tel][data-v-7a95eff8] {
+    padding: 11px 15px;
+}
 }
 div.kpModal form label input[type=text][data-v-7a95eff8]::placeholder,
 div.kpModal form label input[type=email][data-v-7a95eff8]::placeholder,
@@ -583,6 +612,13 @@ div.kpModal div.successState img.successIcon[data-v-7a95eff8] {
   height: 64px;
   margin-bottom: 24px;
 }
+@media (max-width: 960px) {
+div.kpModal div.successState img.successIcon[data-v-7a95eff8] {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 30px;
+}
+}
 div.kpModal div.successState h2[data-v-7a95eff8] {
   margin-bottom: 12px;
 }
@@ -592,6 +628,11 @@ div.kpModal div.successState p[data-v-7a95eff8] {
   text-align: center;
   line-height: 1.5;
   margin-bottom: 24px;
+}
+@media (max-width: 960px) {
+div.kpModal div.successState p[data-v-7a95eff8] {
+    margin-bottom: 30px;
+}
 }
 div.kpModal div.successState button.back[data-v-7a95eff8] {
   width: 100%;
@@ -634,15 +675,30 @@ div.reviewModal[data-v-ed37d741] {
   overflow-y: auto;
   border-radius: 12px;
 }
+@media (max-width: 960px) {
+div.reviewModal[data-v-ed37d741] {
+    padding: 30px 20px;
+}
+}
 div.reviewModal.visible[data-v-ed37d741] {
   display: block;
 }
 div.reviewModal h2[data-v-ed37d741] {
   font-weight: 500;
-  font-size: 32px;
   line-height: 130%;
   color: #000;
   margin-bottom: 20px;
+  font-size: 24px;
+}
+@media (min-width: 480px) {
+div.reviewModal h2[data-v-ed37d741] {
+    font-size: calc(0.009009009 * 100vw + 19.6756756757px);
+}
+}
+@media (min-width: 1368px) {
+div.reviewModal h2[data-v-ed37d741] {
+    font-size: 32px;
+}
 }
 div.reviewModal button.close[data-v-ed37d741] {
   position: absolute;
@@ -653,9 +709,21 @@ div.reviewModal button.close[data-v-ed37d741] {
   cursor: pointer;
   padding: 0;
 }
+@media (max-width: 960px) {
+div.reviewModal button.close[data-v-ed37d741] {
+    top: 20px;
+    right: 20px;
+}
+}
 div.reviewModal button.close img.closeIcon[data-v-ed37d741] {
   width: 20px;
   height: 20px;
+}
+@media (max-width: 960px) {
+div.reviewModal button.close img.closeIcon[data-v-ed37d741] {
+    width: 11px;
+    height: 11px;
+}
 }
 div.reviewModal div.reviewState[data-v-ed37d741] {
   display: block;
@@ -665,11 +733,26 @@ div.reviewModal div.reviewState[data-v-ed37d741] {
 div.reviewModal span.reviewProduct[data-v-ed37d741] {
   display: block;
   font-weight: 400;
-  font-size: 16px;
   line-height: 130%;
   color: #000;
   opacity: 0.8;
   margin-bottom: 30px;
+  font-size: 12px;
+}
+@media (min-width: 480px) {
+div.reviewModal span.reviewProduct[data-v-ed37d741] {
+    font-size: calc(0.0045045045 * 100vw + 9.8378378378px);
+}
+}
+@media (min-width: 1368px) {
+div.reviewModal span.reviewProduct[data-v-ed37d741] {
+    font-size: 16px;
+}
+}
+@media (max-width: 960px) {
+div.reviewModal span.reviewProduct[data-v-ed37d741] {
+    margin-bottom: 25px;
+}
 }
 div.reviewModal div.stars[data-v-ed37d741] {
   display: grid;
@@ -698,15 +781,35 @@ div.reviewModal div.stars span.star.active img[data-v-ed37d741], div.reviewModal
 div.reviewModal h3[data-v-ed37d741] {
   display: block;
   font-weight: 500;
-  font-size: 20px;
   line-height: 130%;
   color: #000;
   margin-bottom: 16px;
+  font-size: 14px;
+}
+@media (min-width: 480px) {
+div.reviewModal h3[data-v-ed37d741] {
+    font-size: calc(0.0067567568 * 100vw + 10.7567567568px);
+}
+}
+@media (min-width: 1368px) {
+div.reviewModal h3[data-v-ed37d741] {
+    font-size: 20px;
+}
+}
+@media (max-width: 960px) {
+div.reviewModal h3[data-v-ed37d741] {
+    margin-bottom: 10px;
+}
 }
 div.reviewModal div.inputs[data-v-ed37d741] {
   display: grid;
   grid-gap: 10px;
   margin-bottom: 30px;
+}
+@media (max-width: 960px) {
+div.reviewModal div.inputs[data-v-ed37d741] {
+    margin-bottom: 20px;
+}
 }
 div.reviewModal textarea.reviewComment[data-v-ed37d741] {
   width: 100%;
@@ -738,6 +841,11 @@ div.reviewModal input.reviewInput[data-v-ed37d741] {
   font-weight: 400;
   font-size: 14px;
 }
+@media (max-width: 960px) {
+div.reviewModal input.reviewInput[data-v-ed37d741] {
+    padding: 11px 15px;
+}
+}
 div.reviewModal input.reviewInput[data-v-ed37d741]::placeholder {
   color: rgba(0, 0, 0, 0.5);
 }
@@ -751,6 +859,11 @@ div.reviewModal div.uploadArea[data-v-ed37d741] {
   background: #f5f5f5;
   position: relative;
   margin-bottom: 32px;
+}
+@media (max-width: 960px) {
+div.reviewModal div.uploadArea[data-v-ed37d741] {
+    margin-bottom: 20px;
+}
 }
 div.reviewModal div.uploadArea[data-v-ed37d741]:hover {
   border-color: #059d89;
@@ -788,6 +901,17 @@ div.reviewModal div.uploadArea div.uploadContent span.uploadText[data-v-ed37d741
   line-height: 130%;
   color: #778493;
   max-width: 240px;
+  font-size: 12px;
+}
+@media (min-width: 480px) {
+div.reviewModal div.uploadArea div.uploadContent span.uploadText[data-v-ed37d741] {
+    font-size: calc(0.0067567568 * 100vw + 8.7567567568px);
+}
+}
+@media (min-width: 1368px) {
+div.reviewModal div.uploadArea div.uploadContent span.uploadText[data-v-ed37d741] {
+    font-size: 18px;
+}
 }
 div.reviewModal button.submit[data-v-ed37d741] {
   cursor: pointer;
@@ -795,7 +919,6 @@ div.reviewModal button.submit[data-v-ed37d741] {
   height: 48px;
   border-radius: 4px;
   padding: 11px 29px;
-  width: 540px;
   height: 40px;
   background: #01579b;
   font-weight: 600;
@@ -818,6 +941,13 @@ div.reviewModal div.successState img.successIcon[data-v-ed37d741] {
   height: 64px;
   margin-bottom: 24px;
 }
+@media (max-width: 960px) {
+div.reviewModal div.successState img.successIcon[data-v-ed37d741] {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 30px;
+}
+}
 div.reviewModal div.successState h2[data-v-ed37d741] {
   margin-bottom: 12px;
 }
@@ -827,6 +957,11 @@ div.reviewModal div.successState p[data-v-ed37d741] {
   text-align: center;
   line-height: 1.5;
   margin-bottom: 24px;
+}
+@media (max-width: 960px) {
+div.reviewModal div.successState p[data-v-ed37d741] {
+    margin-bottom: 30px;
+}
 }
 div.reviewModal div.successState button.back[data-v-ed37d741] {
   width: 100%;
@@ -869,15 +1004,30 @@ div.quickBuyModal[data-v-f8f1f8c8] {
   overflow-y: auto;
   border-radius: 12px;
 }
+@media (max-width: 960px) {
+div.quickBuyModal[data-v-f8f1f8c8] {
+    padding: 30px 20px;
+}
+}
 div.quickBuyModal.visible[data-v-f8f1f8c8] {
   display: block;
 }
 div.quickBuyModal h2[data-v-f8f1f8c8] {
   font-weight: 500;
-  font-size: 32px;
   line-height: 130%;
   color: #000;
   margin-bottom: 16px;
+  font-size: 24px;
+}
+@media (min-width: 480px) {
+div.quickBuyModal h2[data-v-f8f1f8c8] {
+    font-size: calc(0.009009009 * 100vw + 19.6756756757px);
+}
+}
+@media (min-width: 1368px) {
+div.quickBuyModal h2[data-v-f8f1f8c8] {
+    font-size: 32px;
+}
 }
 div.quickBuyModal button.close[data-v-f8f1f8c8] {
   position: absolute;
@@ -888,9 +1038,21 @@ div.quickBuyModal button.close[data-v-f8f1f8c8] {
   cursor: pointer;
   padding: 0;
 }
+@media (max-width: 960px) {
+div.quickBuyModal button.close[data-v-f8f1f8c8] {
+    top: 20px;
+    right: 20px;
+}
+}
 div.quickBuyModal button.close img.closeIcon[data-v-f8f1f8c8] {
   width: 20px;
   height: 20px;
+}
+@media (max-width: 960px) {
+div.quickBuyModal button.close img.closeIcon[data-v-f8f1f8c8] {
+    width: 11px;
+    height: 11px;
+}
 }
 div.quickBuyModal div.buyState[data-v-f8f1f8c8] {
   display: block;
@@ -898,11 +1060,24 @@ div.quickBuyModal div.buyState[data-v-f8f1f8c8] {
   transition: opacity 0.3s ease;
 }
 div.quickBuyModal div.product[data-v-f8f1f8c8] {
+  position: relative;
   display: grid;
   align-items: start;
   grid-template-columns: max-content 1fr max-content;
   grid-gap: 15px;
   margin-bottom: 30px;
+}
+@media (max-width: 960px) {
+div.quickBuyModal div.product[data-v-f8f1f8c8] {
+    margin-bottom: 15px;
+    grid-gap: 12px;
+    padding-left: 91px;
+}
+}
+@media (max-width: 640px) {
+div.quickBuyModal div.product[data-v-f8f1f8c8] {
+    grid-template-columns: 1fr;
+}
 }
 div.quickBuyModal div.product img.productImg[data-v-f8f1f8c8] {
   width: 76px;
@@ -910,6 +1085,13 @@ div.quickBuyModal div.product img.productImg[data-v-f8f1f8c8] {
   border-radius: 8px;
   background: #F9F9F9;
   object-fit: contain;
+}
+@media (max-width: 960px) {
+div.quickBuyModal div.product img.productImg[data-v-f8f1f8c8] {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
 }
 div.quickBuyModal div.product div.productInfo[data-v-f8f1f8c8] {
   display: grid;
@@ -945,14 +1127,24 @@ div.quickBuyModal form[data-v-f8f1f8c8] {
   display: grid;
   grid-gap: 15px;
 }
+@media (max-width: 960px) {
+div.quickBuyModal form[data-v-f8f1f8c8] {
+    grid-gap: 10px;
+}
+}
 div.quickBuyModal form label input[type=text][data-v-f8f1f8c8],
 div.quickBuyModal form label input[type=tel][data-v-f8f1f8c8] {
   width: 100%;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 5px;
-  width: 540px;
   background: #fff;
   padding: 13px 20px;
+}
+@media (max-width: 960px) {
+div.quickBuyModal form label input[type=text][data-v-f8f1f8c8],
+  div.quickBuyModal form label input[type=tel][data-v-f8f1f8c8] {
+    padding: 11px 15px;
+}
 }
 div.quickBuyModal form label input[type=text][data-v-f8f1f8c8]::placeholder,
 div.quickBuyModal form label input[type=tel][data-v-f8f1f8c8]::placeholder {
@@ -1009,6 +1201,11 @@ div.quickBuyModal form button.submit[data-v-f8f1f8c8] {
   margin-top: 10px;
   padding: 11px 26px;
 }
+@media (max-width: 960px) {
+div.quickBuyModal form button.submit[data-v-f8f1f8c8] {
+    height: 40px;
+}
+}
 div.quickBuyModal form button.submit[data-v-f8f1f8c8]:hover {
   background: #01579B;
 }
@@ -1023,6 +1220,13 @@ div.quickBuyModal div.successState img.successIcon[data-v-f8f1f8c8] {
   height: 64px;
   margin-bottom: 24px;
 }
+@media (max-width: 960px) {
+div.quickBuyModal div.successState img.successIcon[data-v-f8f1f8c8] {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 30px;
+}
+}
 div.quickBuyModal div.successState h2[data-v-f8f1f8c8] {
   margin-bottom: 12px;
 }
@@ -1032,6 +1236,11 @@ div.quickBuyModal div.successState p[data-v-f8f1f8c8] {
   text-align: center;
   line-height: 1.5;
   margin-bottom: 24px;
+}
+@media (max-width: 960px) {
+div.quickBuyModal div.successState p[data-v-f8f1f8c8] {
+    margin-bottom: 30px;
+}
 }
 div.quickBuyModal div.successState button.back[data-v-f8f1f8c8] {
   width: 100%;

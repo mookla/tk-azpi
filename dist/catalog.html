@@ -15,6 +15,150 @@
 				margin-top: 60px;
 				margin-bottom: 60px;
 			}
+			@media (max-width: 960px) {
+				section.catalog-info[data-v-c59e2d0d] {
+					margin-top: 50px;
+					margin-bottom: 50px;
+				}
+			}
+			section.catalog-info h1[data-v-c59e2d0d] {
+				font-weight: 500;
+				line-height: 130%;
+				color: #000;
+				margin-bottom: 16px;
+				font-size: 24px;
+			}
+			@media (min-width: 480px) {
+				section.catalog-info h1[data-v-c59e2d0d] {
+					font-size: calc(0.009009009 * 100vw + 19.6756756757px);
+				}
+			}
+			@media (min-width: 1368px) {
+				section.catalog-info h1[data-v-c59e2d0d] {
+					font-size: 32px;
+				}
+			}
+			section.catalog-info h2[data-v-c59e2d0d] {
+				font-weight: 500;
+				line-height: 130%;
+				color: #000;
+				margin-bottom: 16px;
+				margin-top: 30px;
+				font-size: 18px;
+			}
+			@media (min-width: 480px) {
+				section.catalog-info h2[data-v-c59e2d0d] {
+					font-size: calc(0.0067567568 * 100vw + 14.7567567568px);
+				}
+			}
+			@media (min-width: 1368px) {
+				section.catalog-info h2[data-v-c59e2d0d] {
+					font-size: 24px;
+				}
+			}
+			section.catalog-info ul[data-v-c59e2d0d] {
+				display: grid;
+				grid-gap: 10px;
+			}
+			section.catalog-info ul li[data-v-c59e2d0d] {
+				position: relative;
+				display: grid;
+			}
+			section.catalog-info ul li[data-v-c59e2d0d] > *:first-child {
+				margin-left: 30px;
+			}
+			section.catalog-info ul li[data-v-c59e2d0d]::before {
+				content: "";
+				display: block;
+				width: 5px;
+				height: 5px;
+				background: black;
+				border-radius: 50%;
+				position: absolute;
+				top: 0.5em;
+				left: 10px;
+			}
+			section.catalog-info ul li span.title[data-v-c59e2d0d] {
+				font-weight: 500;
+				font-size: 18px;
+				line-height: 130%;
+				color: #000;
+				font-size: 16px;
+			}
+			@media (min-width: 480px) {
+				section.catalog-info ul li span.title[data-v-c59e2d0d] {
+					font-size: calc(0.0022522523 * 100vw + 14.9189189189px);
+				}
+			}
+			@media (min-width: 1368px) {
+				section.catalog-info ul li span.title[data-v-c59e2d0d] {
+					font-size: 18px;
+				}
+			}
+			section.catalog-info ol li[data-v-c59e2d0d] {
+				list-style-type: decimal;
+				list-style-position: inside;
+			}
+			section.catalog-info table[data-v-c59e2d0d] {
+				width: 100%;
+				border-collapse: collapse;
+				background: white;
+				border-radius: 5px;
+				overflow: clip;
+			}
+			section.catalog-info table thead tr th[data-v-c59e2d0d] {
+				vertical-align: top;
+				padding: 13px 18px;
+				text-align: left;
+				font-weight: 500;
+				color: #000;
+				background: #edf2f7;
+				font-size: 12px;
+			}
+			@media (min-width: 480px) {
+				section.catalog-info table thead tr th[data-v-c59e2d0d] {
+					font-size: calc(0.0033783784 * 100vw + 10.3783783784px);
+				}
+			}
+			@media (min-width: 1368px) {
+				section.catalog-info table thead tr th[data-v-c59e2d0d] {
+					font-size: 15px;
+				}
+			}
+			@media (max-width: 960px) {
+				section.catalog-info table thead tr th[data-v-c59e2d0d] {
+					padding: 15px;
+				}
+			}
+			section.catalog-info table tbody tr td[data-v-c59e2d0d] {
+				vertical-align: top;
+				padding: 13px 18px;
+				text-align: left;
+				font-weight: 400;
+				color: #000;
+				font-size: 12px;
+			}
+			@media (min-width: 480px) {
+				section.catalog-info table tbody tr td[data-v-c59e2d0d] {
+					font-size: calc(0.0033783784 * 100vw + 10.3783783784px);
+				}
+			}
+			@media (min-width: 1368px) {
+				section.catalog-info table tbody tr td[data-v-c59e2d0d] {
+					font-size: 15px;
+				}
+			}
+			@media (max-width: 960px) {
+				section.catalog-info table tbody tr td[data-v-c59e2d0d] {
+					padding: 15px;
+				}
+			}
+			section.catalog-info table tbody tr td[data-v-c59e2d0d]:not(:last-child) {
+				border-right: 1px solid #e0e0e0;
+			}
+			section.catalog-info table tbody tr:nth-child(2n-1) td[data-v-c59e2d0d] {
+				background: #fafbfc;
+			}
 
 			/* Компонент: src\components\Faq.vue */
 			section.faq[data-v-b41d77f2] {
@@ -72,15 +216,53 @@
 			}
 
 			/* Компонент: src\components\catalog\CatalogFilter.vue */
+			@charset "UTF-8";
 			div.filter[data-v-867cadfe] {
 				display: grid;
 				grid-gap: 20px;
+				transition: opacity 0.3s;
 			}
 			@media (max-width: 1280px) {
 				div.filter[data-v-867cadfe] {
 					position: fixed;
 					top: 0;
 					left: 0;
+					background: white;
+					z-index: 10;
+					padding: 25px 20px;
+					width: 100%;
+					height: 100%;
+					overflow-y: auto;
+					opacity: 0;
+					pointer-events: none;
+				}
+			}
+			div.filter.opened[data-v-867cadfe] {
+				opacity: 1;
+				pointer-events: auto;
+			}
+			div.filter button.close[data-v-867cadfe] {
+				position: absolute;
+				top: 20px;
+				right: 20px;
+				background: none;
+				border: none;
+				cursor: pointer;
+				padding: 0;
+			}
+			div.filter button.close img.closeIcon[data-v-867cadfe] {
+				width: 20px;
+				height: 20px;
+			}
+			div.filter div.title[data-v-867cadfe] {
+				max-height: 20px;
+				font-weight: 600;
+				font-size: 18px;
+				line-height: 130%;
+				color: #000;
+			}
+			@media (max-width: 960px) {
+				div.filter div.title[data-v-867cadfe] {
 					display: none;
 				}
 			}
@@ -93,6 +275,11 @@
 			div.filter[data-v-867cadfe] > * {
 				max-width: 300px;
 			}
+			@media (max-width: 1280px) {
+				div.filter[data-v-867cadfe] > * {
+					max-width: unset;
+				}
+			}
 			div.filter div.categories[data-v-867cadfe] {
 				display: grid;
 				grid-gap: 10px;
@@ -100,6 +287,19 @@
 				border-bottom: 1px solid rgba(0, 0, 0, 0.2);
 				padding-top: 20px;
 				padding-bottom: 20px;
+			}
+			@media (max-width: 960px) {
+				div.filter div.categories[data-v-867cadfe] {
+					border-top: unset;
+				}
+				div.filter div.categories[data-v-867cadfe]::before {
+					content: "Фильтр";
+					font-weight: 500;
+					font-size: 20px;
+					line-height: 130%;
+					color: #1b2745;
+					margin-bottom: 10px;
+				}
 			}
 			div.filter div.categories h4[data-v-867cadfe] {
 				margin-bottom: 5px;
@@ -330,6 +530,20 @@
 			section.title div.container h1[data-v-98e68109] {
 				line-height: 110%;
 			}
+			section.title div.container h1[data-v-98e68109]::after {
+				content: attr(data-count);
+				font-weight: 400;
+				font-size: 14px;
+				line-height: 110%;
+				color: #b8b8b8;
+				padding-left: 10px;
+				display: none;
+			}
+			@media (max-width: 1280px) {
+				section.title div.container h1[data-v-98e68109]::after {
+					display: inline;
+				}
+			}
 			section.products div.container[data-v-98e68109] {
 				display: grid;
 				align-items: start;
@@ -367,8 +581,8 @@
 				align-items: center;
 				margin-bottom: 20px;
 			}
-			section.products div.container div.sorts div.sort[data-v-98e68109] {
-				display: grid;
+			section.products div.container div.sorts div.sort-select[data-v-98e68109] {
+				display: none;
 				grid-auto-flow: column;
 				grid-auto-columns: max-content;
 				align-items: center;
@@ -378,8 +592,221 @@
 				line-height: 130%;
 				color: #000;
 			}
-			section.products div.container div.sorts div.filter[data-v-98e68109] {
+			@media (max-width: 960px) {
+				section.products div.container div.sorts div.sort-select[data-v-98e68109] {
+					display: grid;
+				}
+			}
+			section.products div.container div.sorts div.sort-select div.select[data-v-98e68109] {
+				position: relative;
+				z-index: 2;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.selected_item[data-v-98e68109] {
+				cursor: pointer;
 				display: grid;
+				grid-template-columns: repeat(2, max-content);
+				align-items: center;
+				grid-gap: 7px;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.selected_item
+				svg[data-v-98e68109] {
+				transition: all 0.5s;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list[data-v-98e68109] {
+				position: absolute;
+				top: 100%;
+				left: 0;
+				width: max-content;
+				display: grid;
+				grid-template-rows: 0fr;
+				transition: grid-template-rows 0.5s;
+				box-shadow:
+					0 9px 19px 0 rgba(186, 186, 186, 0.1),
+					0 35px 35px 0 rgba(186, 186, 186, 0.09),
+					0 79px 47px 0 rgba(186, 186, 186, 0.05),
+					0 140px 56px 0 rgba(186, 186, 186, 0.01),
+					0 219px 61px 0 rgba(186, 186, 186, 0);
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list
+				div.select_overflow[data-v-98e68109] {
+				overflow: hidden;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list
+				div.select_overflow
+				div.select_wrap[data-v-98e68109] {
+				display: grid;
+				grid-gap: 18px;
+				padding: 20px 15px;
+				background: white;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list
+				div.select_overflow
+				div.select_wrap
+				span[data-v-98e68109] {
+				cursor: pointer;
+				opacity: 0.7;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list
+				div.select_overflow
+				div.select_wrap
+				span[data-v-98e68109]:hover {
+				opacity: 1;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select
+				div.select_list
+				div.select_overflow
+				div.select_wrap
+				span.active[data-v-98e68109] {
+				font-weight: 600;
+				opacity: 1;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.opened
+				div.selected_item
+				svg[data-v-98e68109] {
+				transform: rotate(180deg);
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.opened
+				div.select_list[data-v-98e68109] {
+				grid-template-rows: 1fr;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.border
+				div.selected_item[data-v-98e68109] {
+				grid-template-columns: 1fr max-content;
+				border: 1px solid rgba(32, 10, 10, 0.2);
+				padding: 15px;
+			}
+			@media (max-width: 960px) {
+				section.products
+					div.container
+					div.sorts
+					div.sort-select
+					div.select.border
+					div.selected_item[data-v-98e68109] {
+					padding-top: 12px;
+					padding-bottom: 12px;
+				}
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.border
+				div.select_list[data-v-98e68109] {
+				width: 100%;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.border.opened
+				div.selected_item[data-v-98e68109] {
+				border: 1px solid black;
+			}
+			section.products
+				div.container
+				div.sorts
+				div.sort-select
+				div.select.border:hover
+				div.selected_item[data-v-98e68109] {
+				border: 1px solid black;
+			}
+			section.products div.container div.sorts div.sort-choice[data-v-98e68109] {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+				border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+				padding-bottom: 16px;
+			}
+			@media (max-width: 960px) {
+				section.products div.container div.sorts div.sort-choice[data-v-98e68109] {
+					display: none;
+				}
+			}
+			section.products div.container div.sorts div.sort-choice b[data-v-98e68109] {
+				font-weight: 400;
+				font-size: 18px;
+				line-height: 130%;
+				color: #000;
+			}
+			section.products div.container div.sorts div.sort-choice div.item[data-v-98e68109] {
+				display: grid;
+				grid-auto-flow: column;
+				grid-auto-columns: max-content;
+				align-items: center;
+				grid-gap: 5px;
+			}
+			section.products div.container div.sorts div.sort-choice div.item span[data-v-98e68109] {
+				font-weight: 400;
+				font-size: 18px;
+				line-height: 130%;
+				color: #000;
+				opacity: 0.5;
+			}
+			section.products div.container div.sorts div.sort-choice div.item img[data-v-98e68109] {
+				display: none;
+			}
+			section.products div.container div.sorts div.sort-choice div.item.active span[data-v-98e68109] {
+				font-weight: 500;
+				color: #01579b;
+				opacity: 1;
+			}
+			section.products div.container div.sorts div.sort-choice div.item.active img[data-v-98e68109] {
+				display: block;
+			}
+			section.products div.container div.sorts div.filter[data-v-98e68109] {
+				cursor: pointer;
+				display: none;
 				grid-auto-flow: column;
 				grid-auto-columns: max-content;
 				align-items: center;
@@ -388,6 +815,11 @@
 				font-size: 12px;
 				line-height: 130%;
 				color: #000;
+			}
+			@media (max-width: 960px) {
+				section.products div.container div.sorts div.filter[data-v-98e68109] {
+					display: grid;
+				}
 			}
 			section.products div.container div.nav button.show-more-reviews[data-v-98e68109] {
 				display: block;
@@ -493,12 +925,23 @@
 						><a href="#" data-v-98e68109="">Система впрыска Common Rail</a
 						><span data-v-98e68109="">ТНВД</span>
 					</div>
-					<h1 data-v-98e68109="">Система впрыска Common Rail</h1>
+					<h1 data-count="135&nbsp;товаров" data-v-98e68109="">Система впрыска Common Rail</h1>
 				</div>
 			</section>
 			<section class="products" data-v-98e68109="">
 				<div class="container" data-v-98e68109="">
 					<div class="filter" data-v-867cadfe="" data-v-98e68109="">
+						<button class="close" data-v-867cadfe="">
+							<img
+								class="closeIcon"
+								src="../../../assets/images/modal_cross.svg"
+								alt="Закрыть"
+								data-v-867cadfe=""
+							/>
+						</button>
+						<div class="title" data-v-867cadfe="">
+							<span data-v-867cadfe="">Найдено 135&nbsp;товаров</span>
+						</div>
 						<div class="categories" data-v-867cadfe="">
 							<h4 data-v-867cadfe="">Категория</h4>
 							<a href="#" data-v-867cadfe=""
@@ -1024,10 +1467,46 @@
 					</div>
 					<div class="wrap" data-v-98e68109="">
 						<div class="sorts" data-v-98e68109="">
-							<div class="sort" data-v-98e68109="">
-								<img src="assets/images/sort.svg" data-v-98e68109="" /><span data-v-98e68109=""
-									>По популярности</span
-								>
+							<div class="sort-select" data-v-98e68109="">
+								<img src="assets/images/sort.svg" data-v-98e68109="" />
+								<div class="select" data-v-98e68109="">
+									<input type="hidden" name="sort" value="popular" data-v-98e68109="" />
+									<div class="selected_item" data-v-98e68109="">
+										<span data-v-98e68109="">по популярности</span>
+									</div>
+									<div class="select_list" data-v-98e68109="">
+										<div class="select_overflow" data-v-98e68109="">
+											<div class="select_wrap" data-v-98e68109="">
+												<span class="active" data-value="popular" data-v-98e68109="">по популярности</span
+												><span data-value="cheap" data-v-98e68109="">сначала дешевле</span
+												><span data-value="expensive" data-v-98e68109="">сначала дороже</span
+												><span data-value="new" data-v-98e68109="">по новизне</span>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="sort-choice" data-v-98e68109="">
+								<b data-v-98e68109="">Сортировать по:</b>
+								<div class="item" data-v-98e68109="">
+									<span data-v-98e68109="">популярности</span
+									><img src="assets/images/sort.svg" data-v-98e68109="" />
+								</div>
+								<div class="item" data-v-98e68109="">
+									<span data-v-98e68109="">новизне</span
+									><img src="assets/images/sort.svg" data-v-98e68109="" />
+								</div>
+								<div class="item" data-v-98e68109="">
+									<span data-v-98e68109="">алфавиту</span
+									><img src="assets/images/sort.svg" data-v-98e68109="" />
+								</div>
+								<div class="item" data-v-98e68109="">
+									<span data-v-98e68109="">наличию на складе</span
+									><img src="assets/images/sort.svg" data-v-98e68109="" />
+								</div>
+								<div class="item active" data-v-98e68109="">
+									<span data-v-98e68109="">цене</span><img src="assets/images/sort.svg" data-v-98e68109="" />
+								</div>
 							</div>
 							<div class="filter" data-v-98e68109="">
 								<img src="assets/images/filter.svg" data-v-98e68109="" /><span data-v-98e68109=""
@@ -4251,31 +4730,22 @@
 						производителей.
 					</p>
 					<h2 data-v-c59e2d0d="">Преимущества сотрудничества</h2>
-					<div class="advantages-list" data-v-c59e2d0d="">
-						<div class="advantage-item" data-v-c59e2d0d="">
-							<div class="number" data-v-c59e2d0d="">1</div>
-							<div class="content" data-v-c59e2d0d="">
-								<span class="title" data-v-c59e2d0d="">Гарантия качества</span
-								><span class="text" data-v-c59e2d0d="">Проверенная продукция от надёжных поставщиков</span>
-							</div>
-						</div>
-						<div class="advantage-item" data-v-c59e2d0d="">
-							<div class="number" data-v-c59e2d0d="">2</div>
-							<div class="content" data-v-c59e2d0d="">
-								<span class="title" data-v-c59e2d0d="">Удобная доставка</span
-								><span class="text" data-v-c59e2d0d="">Отправка заказов по всей территории России</span>
-							</div>
-						</div>
-						<div class="advantage-item" data-v-c59e2d0d="">
-							<div class="number" data-v-c59e2d0d="">3</div>
-							<div class="content" data-v-c59e2d0d="">
-								<span class="title" data-v-c59e2d0d="">Помощь специалистов</span
-								><span class="text" data-v-c59e2d0d=""
-									>Консультации по подбору и совместности запчастей</span
-								>
-							</div>
-						</div>
-					</div>
+					<ul data-v-c59e2d0d="">
+						<li data-v-c59e2d0d="">
+							<span class="title" data-v-c59e2d0d="">Гарантия качества</span
+							><span class="text" data-v-c59e2d0d="">Проверенная продукция от надёжных поставщиков</span>
+						</li>
+						<li data-v-c59e2d0d="">
+							<span class="title" data-v-c59e2d0d="">Удобная доставка</span
+							><span class="text" data-v-c59e2d0d="">Отправка заказов по всей территории России</span>
+						</li>
+						<li data-v-c59e2d0d="">
+							<span class="title" data-v-c59e2d0d="">Помощь специалистов</span
+							><span class="text" data-v-c59e2d0d=""
+								>Консультации по подбору и совместности запчастей</span
+							>
+						</li>
+					</ul>
 					<h2 data-v-c59e2d0d="">Как подобрать подходящую деталь?</h2>
 					<ol class="steps" data-v-c59e2d0d="">
 						<li data-v-c59e2d0d="">Определите наименование необходимой запчасти</li>
@@ -4678,6 +5148,54 @@
 							btn.textContent = isOpen ? "Скрыть" : "Показать ещё 10";
 						});
 					}
+
+					const filterCross = document.querySelector("div.filter button.close");
+					const filterOpen = document.querySelector(
+						"section.products div.container div.sorts div.filter",
+					);
+					const filterContent = document.querySelector("section.products div.container > div.filter");
+					filterCross.addEventListener("click", (event) => {
+						filterContent.classList.remove("opened");
+					});
+					filterOpen.addEventListener("click", (event) => {
+						filterContent.classList.add("opened");
+					});
+				},
+			)()(
+				// Компонент: src\pages\catalog.vue
+				function () {
+					// Селект
+					document.querySelectorAll(".select").forEach((select) => {
+						const selected = select.querySelector(".selected_item");
+						const list = select.querySelector(".select_list");
+						const input = select.querySelector('input[type="hidden"]');
+
+						selected.addEventListener("click", (e) => {
+							e.stopPropagation();
+
+							// закрываем остальные
+							document.querySelectorAll(".select.opened").forEach((item) => {
+								if (item !== select) {
+									item.classList.remove("opened");
+								}
+							});
+
+							select.classList.toggle("opened");
+						});
+
+						list.querySelectorAll("span").forEach((option) => {
+							option.addEventListener("click", () => {
+								selected.querySelector("span").textContent = option.textContent;
+								input.value = option.dataset.value;
+								list.querySelectorAll("span").forEach((item) => {
+									item.classList.remove("active");
+								});
+								option.classList.add("active");
+								select.classList.remove("active");
+								select.classList.remove("opened");
+							});
+						});
+					});
 				},
 			)();
 		</script>
