@@ -218,6 +218,7 @@
 			/* Компонент: src\components\catalog\CatalogFilter.vue */
 			@charset "UTF-8";
 			div.filter[data-v-867cadfe] {
+				position: relative;
 				display: grid;
 				grid-gap: 20px;
 				transition: opacity 0.3s;
@@ -249,6 +250,12 @@
 				border: none;
 				cursor: pointer;
 				padding: 0;
+				display: none;
+			}
+			@media (max-width: 960px) {
+				div.filter button.close[data-v-867cadfe] {
+					display: block;
+				}
 			}
 			div.filter button.close img.closeIcon[data-v-867cadfe] {
 				width: 20px;
