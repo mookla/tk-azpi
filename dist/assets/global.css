@@ -197,6 +197,10 @@ div.swiper-navigation div.arrow:last-child img {
 div.swiper-navigation div.arrow:hover {
   box-shadow: 0 5px 30px 0 rgba(0, 0, 0, 0.15);
 }
+div.swiper-navigation div.arrow.swiper-button-lock {
+  opacity: 0;
+  pointer-events: none;
+}
 
 div.swiper-scrollbar-custom {
   display: none;
@@ -229,4 +233,31 @@ div.swiper-scrollbar-custom div.swiper-scrollbar-drag::after {
   width: 100%;
   height: 30px;
   transform: translateY(-50%);
+}
+
+label.checkbox {
+  cursor: pointer;
+  display: grid;
+  align-items: center;
+  grid-template-columns: max-content 1fr;
+  grid-gap: 10px;
+}
+label.checkbox input {
+  display: none;
+}
+label.checkbox input:checked + div.tick {
+  background: #1B2932;
+}
+label.checkbox div.tick {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 5px;
+  width: 20px;
+  height: 20px;
+}
+label.checkbox span {
+  font-size: 14px;
+  color: #000;
 }

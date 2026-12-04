@@ -34,16 +34,16 @@ new Swiper(productsSwiper, {
 
 <template lang="pug">
 
-    mixin slide(image, title)
+    mixin slide(image, title, price, stock, code, stockClass)
         div.swiper-slide
             a(href="#").product
                 img(src=image, alt=title).preview
                 span.title= title
                 div.details
-                    span.stock В наличии
-                    span.code Арт: NS01-10812
+                    span.stock(class=stockClass)= stock
+                    span.code= 'Арт: ' + code
                 div.price
-                    span.price 14 484 ₽/шт
+                    span.price= price
                     button: img(src="assets/images/cart.svg")
 
 
@@ -57,15 +57,15 @@ new Swiper(productsSwiper, {
             div.slider
                 div.swiper
                     div.swiper-wrapper
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
-                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00')
+                        +slide('assets/images/product.webp', 'Форсунка А‑04‑027‑00‑00‑00‑00', '14 484 ₽/шт', 'В наличии', 'NS01-10812', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 04.04.027‑00‑00‑00‑00', '12 890 ₽/шт', 'В наличии', 'NS02-10813', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 03.04.027‑00‑00‑00‑00', '15 200 ₽/шт', 'В наличии', 'NS03-10814', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 05.04.027‑00‑00‑00‑00', '18 750 ₽/шт', 'Мало', 'NS04-10815', 'low')
+                        +slide('assets/images/product.webp', 'Форсунка 06.04.027‑00‑00‑00‑00', '11 340 ₽/шт', 'В наличии', 'NS05-10816', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 07.04.027‑00‑00‑00‑00', '16 920 ₽/шт', 'В наличии', 'NS06-10817', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 08.04.027‑00‑00‑00‑00', '9 870 ₽/шт', 'Нет', 'NS07-10818', 'out')
+                        +slide('assets/images/product.webp', 'Форсунка 09.04.027‑00‑00‑00‑00', '13 560 ₽/шт', 'В наличии', 'NS08-10819', 'available')
+                        +slide('assets/images/product.webp', 'Форсунка 10.04.027‑00‑00‑00‑00', '20 100 ₽/шт', 'В наличии', 'NS09-10820', 'available')
 
                 div.swiper-scrollbar-custom
 
@@ -162,8 +162,13 @@ new Swiper(productsSwiper, {
                         span.stock
                             white-space: nowrap
                             line-height: 143%
-                            color: #09c53c
                             +f(12px, 14px)
+                            &.available
+                                color: #09c53c
+                            &.low
+                                color: #f59e0b
+                            &.out
+                                color: #ef4444
 
                         span.code
                             line-height: 143%

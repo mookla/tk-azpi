@@ -68,7 +68,7 @@ document.querySelectorAll('.documents').forEach(section => {
                 span.title= title
                 div.download
                     a(href="#").icon
-                        include ../assets/images/document_download.svg
+                        include ../../assets/images/document_download.svg
                     span.size 0.64 МБ
 
     section.documents
