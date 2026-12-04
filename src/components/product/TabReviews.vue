@@ -69,9 +69,9 @@ if (leaveReviewBtn) {
                         span.date 19 октября 2024
                     p.text Подобрали распылитель по OEM-номеру. Деталь подошла, заказ отправили быстро.
                     div.images
-                        div.img-item: img(src="../../assets/images/product.webp", alt="Фото")
-                        div.img-item: img(src="../../assets/images/product.webp", alt="Фото")
-                        div.img-item: img(src="../../assets/images/product.webp", alt="Фото")
+                        div.img-item: img(src="assets/images/product.webp", alt="Фото")
+                        div.img-item: img(src="assets/images/product.webp", alt="Фото")
+                        div.img-item: img(src="assets/images/product.webp", alt="Фото")
                 div.review
                     div.user
                         span.name Анна
@@ -86,7 +86,7 @@ if (leaveReviewBtn) {
                         span.date 19 октября 2024
                     p.text Подобрали распылитель по OEM-номеру. Деталь подошла, заказ отправили быстро.
                     div.images
-                        div.img-item: img(src="../../assets/images/product.webp", alt="Фото")
+                        div.img-item: img(src="assets/images/product.webp", alt="Фото")
                 button.show-more-reviews Показать ещё 40
                 div.pagination
                     span.current 1
@@ -325,8 +325,8 @@ if (leaveReviewBtn) {
                                 width: 26px
                                 height: 26px
                                 background: #778493
-                                -webkit-mask: url("../../assets/images/star.svg") center / contain no-repeat
-                                mask: url("../../assets/images/star.svg") center / contain no-repeat
+                                -webkit-mask: url("assets/images/star.svg") center / contain no-repeat
+                                mask: url("assets/images/star.svg") center / contain no-repeat
                                 opacity: 0.5
                                 &.filled
                                     background: #01579B
@@ -366,8 +366,8 @@ if (leaveReviewBtn) {
                                 width: 15px
                                 height: 15px
                                 background: #778493
-                                -webkit-mask: url("../../assets/images/star.svg") center / contain no-repeat
-                                mask: url("../../assets/images/star.svg") center / contain no-repeat
+                                -webkit-mask: url("assets/images/star.svg") center / contain no-repeat
+                                mask: url("assets/images/star.svg") center / contain no-repeat
                                 opacity: 0.5
                                 &.filled
                                     background: #01579B

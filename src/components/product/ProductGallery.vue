@@ -72,8 +72,8 @@ if (Swiper) {
                         div.swiper-slide
                             img(src="assets/images/category_2.webp", alt="Вид 3")
                 div.arrows
-                    div.nav-prev: img(src="../../assets/images/swiper_arrow.svg", alt="Назад")
-                    div.nav-next: img(src="../../assets/images/swiper_arrow.svg", alt="Вперед")
+                    div.nav-prev: img(src="assets/images/swiper_arrow.svg", alt="Назад")
+                    div.nav-next: img(src="assets/images/swiper_arrow.svg", alt="Вперед")
 </template>
 
 <style lang="sass" scoped>

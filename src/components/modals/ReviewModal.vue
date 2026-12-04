@@ -71,21 +71,21 @@ uploadInput?.addEventListener('change', () => {
 <template lang="pug">
     div.reviewModal
         button.close
-            img(src="../../../assets/images/modal_cross.svg", alt="Закрыть").closeIcon
+            img(src="assets/images/modal_cross.svg", alt="Закрыть").closeIcon
         div.reviewState
             h2 Ваш отзыв о товаре
             span.reviewProduct Распылитель форсунки АЗПИ-123
             div.stars
                 span.star(data-value="1")
-                    img(src="../../../assets/images/star.svg", alt="1")
+                    img(src="assets/images/star.svg", alt="1")
                 span.star(data-value="2")
-                    img(src="../../../assets/images/star.svg", alt="2")
+                    img(src="assets/images/star.svg", alt="2")
                 span.star(data-value="3")
-                    img(src="../../../assets/images/star.svg", alt="3")
+                    img(src="assets/images/star.svg", alt="3")
                 span.star(data-value="4")
-                    img(src="../../../assets/images/star.svg", alt="4")
+                    img(src="assets/images/star.svg", alt="4")
                 span.star(data-value="5")
-                    img(src="../../../assets/images/star.svg", alt="5")
+                    img(src="assets/images/star.svg", alt="5")
             h3 Вам понравился заказ?
             div.inputs
                 textarea.reviewComment(rows="4", placeholder="Комментарий")

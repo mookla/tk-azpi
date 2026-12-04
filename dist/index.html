@@ -3204,12 +3204,7 @@
 		<div class="overlay" data-modal="kp" data-v-13b64b57="">
 			<div class="kpModal" data-v-7a95eff8="" data-v-13b64b57="">
 				<button class="close" data-v-7a95eff8="">
-					<img
-						class="closeIcon"
-						src="../../../assets/images/modal_cross.svg"
-						alt="Закрыть"
-						data-v-7a95eff8=""
-					/>
+					<img class="closeIcon" src="assets/images/modal_cross.svg" alt="Закрыть" data-v-7a95eff8="" />
 				</button>
 				<div class="formState" data-v-7a95eff8="">
 					<h2 data-v-7a95eff8="">Запросить КП</h2>
@@ -3262,27 +3257,22 @@
 		<div class="overlay" data-modal="review" data-v-13b64b57="">
 			<div class="reviewModal" data-v-ed37d741="" data-v-13b64b57="">
 				<button class="close" data-v-ed37d741="">
-					<img
-						class="closeIcon"
-						src="../../../assets/images/modal_cross.svg"
-						alt="Закрыть"
-						data-v-ed37d741=""
-					/>
+					<img class="closeIcon" src="assets/images/modal_cross.svg" alt="Закрыть" data-v-ed37d741="" />
 				</button>
 				<div class="reviewState" data-v-ed37d741="">
 					<h2 data-v-ed37d741="">Ваш отзыв о товаре</h2>
 					<span class="reviewProduct" data-v-ed37d741="">Распылитель форсунки АЗПИ-123</span>
 					<div class="stars" data-v-ed37d741="">
 						<span class="star" data-value="1" data-v-ed37d741=""
-							><img src="../../../assets/images/star.svg" alt="1" data-v-ed37d741="" /></span
+							><img src="assets/images/star.svg" alt="1" data-v-ed37d741="" /></span
 						><span class="star" data-value="2" data-v-ed37d741=""
-							><img src="../../../assets/images/star.svg" alt="2" data-v-ed37d741="" /></span
+							><img src="assets/images/star.svg" alt="2" data-v-ed37d741="" /></span
 						><span class="star" data-value="3" data-v-ed37d741=""
-							><img src="../../../assets/images/star.svg" alt="3" data-v-ed37d741="" /></span
+							><img src="assets/images/star.svg" alt="3" data-v-ed37d741="" /></span
 						><span class="star" data-value="4" data-v-ed37d741=""
-							><img src="../../../assets/images/star.svg" alt="4" data-v-ed37d741="" /></span
+							><img src="assets/images/star.svg" alt="4" data-v-ed37d741="" /></span
 						><span class="star" data-value="5" data-v-ed37d741=""
-							><img src="../../../assets/images/star.svg" alt="5" data-v-ed37d741=""
+							><img src="assets/images/star.svg" alt="5" data-v-ed37d741=""
 						/></span>
 					</div>
 					<h3 data-v-ed37d741="">Вам понравился заказ?</h3>
@@ -3406,182 +3396,126 @@
 							.querySelector("div.swiper-navigation div.arrow:last-child"),
 					},
 				});
-			})()(
-				// Компонент: src\components\index\Categories.vue
-				function () {
-					const categorySwiper = document.querySelector("section.categories div.swiper");
+			})();
 
-					new Swiper(categorySwiper, {
-						slidesPerView: 6,
-						spaceBetween: 15,
+			// Компонент: src\components\index\Categories.vue
+			(function () {
+				const categorySwiper = document.querySelector("section.categories div.swiper");
 
-						navigation: {
-							prevEl: categorySwiper
-								.closest("section")
-								.querySelector(".swiper-navigation .arrow:first-child"),
-							nextEl: categorySwiper
-								.closest("section")
-								.querySelector(".swiper-navigation .arrow:last-child"),
+				new Swiper(categorySwiper, {
+					slidesPerView: 6,
+					spaceBetween: 15,
+
+					navigation: {
+						prevEl: categorySwiper
+							.closest("section")
+							.querySelector(".swiper-navigation .arrow:first-child"),
+						nextEl: categorySwiper
+							.closest("section")
+							.querySelector(".swiper-navigation .arrow:last-child"),
+					},
+
+					scrollbar: {
+						el: categorySwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
+						draggable: true,
+					},
+
+					breakpoints: {
+						0: {
+							slidesPerView: "auto",
+							spaceBetween: 15,
+							slidesPerGroup: 1,
+							grid: {
+								rows: 2,
+								fill: "row",
+							},
+							freeMode: true,
+							navigation: false,
 						},
 
-						scrollbar: {
-							el: categorySwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
-							draggable: true,
-						},
-
-						breakpoints: {
-							0: {
-								slidesPerView: "auto",
-								spaceBetween: 15,
-								slidesPerGroup: 1,
-								grid: {
-									rows: 2,
-									fill: "row",
-								},
-								freeMode: true,
-								navigation: false,
+						960: {
+							slidesPerView: 4,
+							spaceBetween: 20,
+							grid: {
+								rows: 1,
 							},
-
-							960: {
-								slidesPerView: 4,
-								spaceBetween: 20,
-								grid: {
-									rows: 1,
-								},
-								freeMode: false,
-								navigation: {
-									prevEl: categorySwiper
-										.closest("section")
-										.querySelector(".swiper-navigation .arrow:first-child"),
-									nextEl: categorySwiper
-										.closest("section")
-										.querySelector(".swiper-navigation .arrow:last-child"),
-								},
-							},
-
-							1280: {
-								slidesPerView: 6,
-								spaceBetween: 20,
-								grid: {
-									rows: 1,
-								},
+							freeMode: false,
+							navigation: {
+								prevEl: categorySwiper
+									.closest("section")
+									.querySelector(".swiper-navigation .arrow:first-child"),
+								nextEl: categorySwiper
+									.closest("section")
+									.querySelector(".swiper-navigation .arrow:last-child"),
 							},
 						},
-					});
-				},
-			)()(
-				// Компонент: src\components\index\Products.vue
-				function () {
-					const productsSwiper = document.querySelector("section.products div.swiper");
-					new Swiper(productsSwiper, {
-						slidesPerView: 5,
+
+						1280: {
+							slidesPerView: 6,
+							spaceBetween: 20,
+							grid: {
+								rows: 1,
+							},
+						},
+					},
+				});
+			})();
+
+			// Компонент: src\components\index\Products.vue
+			(function () {
+				const productsSwiper = document.querySelector("section.products div.swiper");
+				new Swiper(productsSwiper, {
+					slidesPerView: 5,
+					spaceBetween: 20,
+					navigation: {
+						prevEl: productsSwiper
+							?.closest("section")
+							.querySelector("div.swiper-navigation div.arrow:first-child"),
+						nextEl: productsSwiper
+							?.closest("section")
+							.querySelector("div.swiper-navigation div.arrow:last-child"),
+					},
+					scrollbar: {
+						el: productsSwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
+						draggable: true,
+					},
+					breakpoints: {
+						0: {
+							slidesPerView: 1.815,
+							spaceBetween: 15,
+						},
+						640: {
+							slidesPerView: 3,
+							spaceBetween: 15,
+						},
+						960: {
+							slidesPerView: 4,
+							spaceBetween: 20,
+						},
+						1280: {
+							slidesPerView: 5,
+							spaceBetween: 20,
+						},
+					},
+				});
+			})();
+
+			// Компонент: src\components\index\Documents.vue
+			(function () {
+				const swipers = new Map();
+
+				document.querySelectorAll("section.documents div.swiper").forEach((swiper) => {
+					const instance = new Swiper(swiper, {
+						slidesPerView: 4,
 						spaceBetween: 20,
-						navigation: {
-							prevEl: productsSwiper
-								?.closest("section")
-								.querySelector("div.swiper-navigation div.arrow:first-child"),
-							nextEl: productsSwiper
-								?.closest("section")
-								.querySelector("div.swiper-navigation div.arrow:last-child"),
-						},
 						scrollbar: {
-							el: productsSwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
+							el: swiper.parentElement.querySelector(".swiper-scrollbar-custom"),
 							draggable: true,
 						},
 						breakpoints: {
 							0: {
 								slidesPerView: 1.815,
 								spaceBetween: 15,
-							},
-							640: {
-								slidesPerView: 3,
-								spaceBetween: 15,
-							},
-							960: {
-								slidesPerView: 4,
-								spaceBetween: 20,
-							},
-							1280: {
-								slidesPerView: 5,
-								spaceBetween: 20,
-							},
-						},
-					});
-				},
-			)()(
-				// Компонент: src\components\index\Documents.vue
-				function () {
-					const swipers = new Map();
-
-					document.querySelectorAll("section.documents div.swiper").forEach((swiper) => {
-						const instance = new Swiper(swiper, {
-							slidesPerView: 4,
-							spaceBetween: 20,
-							scrollbar: {
-								el: swiper.parentElement.querySelector(".swiper-scrollbar-custom"),
-								draggable: true,
-							},
-							breakpoints: {
-								0: {
-									slidesPerView: 1.815,
-									spaceBetween: 15,
-									freeMode: true,
-								},
-								640: {
-									slidesPerView: 3,
-									spaceBetween: 15,
-									freeMode: true,
-								},
-								960: {
-									slidesPerView: 4,
-									spaceBetween: 20,
-									freeMode: false,
-								},
-							},
-						});
-
-						swipers.set(swiper.closest(".slider"), instance);
-					});
-
-					document.querySelectorAll(".documents").forEach((section) => {
-						const years = section.querySelectorAll(".years span");
-						const sliders = section.querySelectorAll(".sliders .slider");
-
-						years.forEach((year, index) => {
-							year.addEventListener("click", () => {
-								years.forEach((item) => item.classList.remove("active"));
-								year.classList.add("active");
-
-								sliders.forEach((slider, sliderIndex) => {
-									slider.style.display = sliderIndex === index ? "" : "none";
-
-									if (sliderIndex === index) {
-										swipers.get(slider)?.update();
-									}
-								});
-							});
-						});
-
-						sliders.forEach((slider, index) => {
-							slider.style.display = index === 0 ? "" : "none";
-						});
-					});
-				},
-			)()(
-				// Компонент: src\components\index\News.vue
-				function () {
-					const articleSwiper = document.querySelector("section.news div.swiper");
-					new Swiper(articleSwiper, {
-						slidesPerView: 3,
-						spaceBetween: 20,
-						scrollbar: {
-							el: articleSwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
-							draggable: true,
-						},
-						breakpoints: {
-							0: {
-								slidesPerView: 1.25,
-								spaceBetween: 15,
 								freeMode: true,
 							},
 							640: {
@@ -3596,49 +3530,105 @@
 							},
 						},
 					});
-				},
-			)()(
-				// Компонент: src\components\index\Callback.vue
-				function () {
-					document.querySelectorAll("[data-phone]").forEach((input) => {
-						input.addEventListener("input", () => {
-							let value = input.value.replace(/\D/g, "");
 
-							if (value.startsWith("8") || value.startsWith("7")) {
-								value = value.slice(1);
-							}
+					swipers.set(swiper.closest(".slider"), instance);
+				});
 
-							value = value.slice(0, 10);
+				document.querySelectorAll(".documents").forEach((section) => {
+					const years = section.querySelectorAll(".years span");
+					const sliders = section.querySelectorAll(".sliders .slider");
 
-							let result = "+7";
+					years.forEach((year, index) => {
+						year.addEventListener("click", () => {
+							years.forEach((item) => item.classList.remove("active"));
+							year.classList.add("active");
 
-							if (value.length) result += " (" + value.slice(0, 3);
-							if (value.length >= 4) result += ") " + value.slice(3, 6);
-							if (value.length >= 7) result += "-" + value.slice(6, 8);
-							if (value.length >= 9) result += "-" + value.slice(8, 10);
+							sliders.forEach((slider, sliderIndex) => {
+								slider.style.display = sliderIndex === index ? "" : "none";
 
-							input.value = result;
-						});
-
-						input.addEventListener("focus", () => {
-							if (!input.value) input.value = "+7";
-						});
-
-						input.addEventListener("blur", () => {
-							if (input.value === "+7") input.value = "";
+								if (sliderIndex === index) {
+									swipers.get(slider)?.update();
+								}
+							});
 						});
 					});
 
-					document.querySelector("form").addEventListener("submit", (event) => {
-						const phone = event.target.querySelector("[data-phone]");
+					sliders.forEach((slider, index) => {
+						slider.style.display = index === 0 ? "" : "none";
+					});
+				});
+			})();
 
-						if (phone && phone.value.replace(/\D/g, "").length !== 11) {
-							event.preventDefault();
-							phone.focus();
+			// Компонент: src\components\index\News.vue
+			(function () {
+				const articleSwiper = document.querySelector("section.news div.swiper");
+				new Swiper(articleSwiper, {
+					slidesPerView: 3,
+					spaceBetween: 20,
+					scrollbar: {
+						el: articleSwiper.closest("section").querySelector(".swiper-scrollbar-custom"),
+						draggable: true,
+					},
+					breakpoints: {
+						0: {
+							slidesPerView: 1.25,
+							spaceBetween: 15,
+							freeMode: true,
+						},
+						640: {
+							slidesPerView: 3,
+							spaceBetween: 15,
+							freeMode: true,
+						},
+						960: {
+							slidesPerView: 4,
+							spaceBetween: 20,
+							freeMode: false,
+						},
+					},
+				});
+			})();
+
+			// Компонент: src\components\index\Callback.vue
+			(function () {
+				document.querySelectorAll("[data-phone]").forEach((input) => {
+					input.addEventListener("input", () => {
+						let value = input.value.replace(/\D/g, "");
+
+						if (value.startsWith("8") || value.startsWith("7")) {
+							value = value.slice(1);
 						}
+
+						value = value.slice(0, 10);
+
+						let result = "+7";
+
+						if (value.length) result += " (" + value.slice(0, 3);
+						if (value.length >= 4) result += ") " + value.slice(3, 6);
+						if (value.length >= 7) result += "-" + value.slice(6, 8);
+						if (value.length >= 9) result += "-" + value.slice(8, 10);
+
+						input.value = result;
 					});
-				},
-			)();
+
+					input.addEventListener("focus", () => {
+						if (!input.value) input.value = "+7";
+					});
+
+					input.addEventListener("blur", () => {
+						if (input.value === "+7") input.value = "";
+					});
+				});
+
+				document.querySelector("form").addEventListener("submit", (event) => {
+					const phone = event.target.querySelector("[data-phone]");
+
+					if (phone && phone.value.replace(/\D/g, "").length !== 11) {
+						event.preventDefault();
+						phone.focus();
+					}
+				});
+			})();
 		</script>
 	</body>
 </html>

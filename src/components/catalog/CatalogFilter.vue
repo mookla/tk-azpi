@@ -126,7 +126,7 @@ filterOpen.addEventListener('click', event => { filterContent.classList.add('ope
 
     div.filter
         button.close
-            img(src="../../../assets/images/modal_cross.svg", alt="Закрыть").closeIcon
+            img(src="assets/images/modal_cross.svg", alt="Закрыть").closeIcon
         div.title
             span Найдено 135 товаров
         div.categories

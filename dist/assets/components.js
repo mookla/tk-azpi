@@ -33,7 +33,7 @@ document.querySelectorAll('.product_card').forEach(card => {
         }));
     });
 });
- })()
+ })();
 
 // Компонент: src\components\ProductSwiper.vue
 (function() { 
@@ -76,7 +76,7 @@ document.querySelectorAll('section.products').forEach(section => {
         }
     });
 });
- })()
+ })();
 
 // Компонент: src\components\modals\KpModal.vue
 (function() { 
@@ -88,7 +88,7 @@ window.addEventListener('openKpModal', () => {
     overlay.classList.add('visible');
     document.documentElement.style.overflow = 'hidden';
 });
- })()
+ })();
 
 // Компонент: src\components\modals\ReviewModal.vue
 (function() { 
@@ -159,7 +159,7 @@ uploadInput?.addEventListener('change', () => {
         uploadArea.classList.add('hasFile');
     }
 });
- })()
+ })();
 
 // Компонент: src\components\modals\QuickBuyModal.vue
 (function() { 
@@ -184,7 +184,7 @@ window.addEventListener('openQuickBuy', (e) => {
     overlay.classList.add('visible');
     document.documentElement.style.overflow = 'hidden';
 });
- })()
+ })();
 
 // Компонент: src\components\Modal.vue
 (function() { 
@@ -228,4 +228,4 @@ allModals.forEach(modal => {
 });
 
 
- })()
+ })();

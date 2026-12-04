@@ -12,7 +12,7 @@ window.addEventListener('openKpModal', () => {
 <template lang="pug">
     div.kpModal
         button.close
-            img(src="../../../assets/images/modal_cross.svg", alt="Закрыть").closeIcon
+            img(src="assets/images/modal_cross.svg", alt="Закрыть").closeIcon
         div.formState
             h2 Запросить КП
             form

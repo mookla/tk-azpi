@@ -66,8 +66,8 @@ document.querySelectorAll('section.products').forEach(section => {
             div.header
                 h2= title
                 div.swiper-navigation
-                    div.arrow: img(src="../assets/images/swiper_arrow.svg", alt="Назад")
-                    div.arrow: img(src="../assets/images/swiper_arrow.svg", alt="Вперед")
+                    div.arrow: img(src="assets/images/swiper_arrow.svg", alt="Назад")
+                    div.arrow: img(src="assets/images/swiper_arrow.svg", alt="Вперед")
             div.slider
                 div.swiper
                     div.swiper-wrapper

@@ -318,7 +318,7 @@ export default function vueStatic(options = {}) {
             )
 
             if (script.trim()) {
-                js.set(filename, `(function() { ${script} })()`)
+                js.set(filename, `(function() { ${script} })();`)
             }
 
             // 7. Компилируем стили компонента.

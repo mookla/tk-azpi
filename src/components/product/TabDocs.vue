@@ -53,7 +53,7 @@ if (swiperEl && scrollbarEl) {
                     div.swiper-wrapper
                         div.swiper-slide
                             div.document
-                                img(src="../../assets/images/document.svg", alt="Документ").icon
+                                img(src="assets/images/document.svg", alt="Документ").icon
                                 span.title Каталог продукции
                                 div.download
                                     a(href="#").icon
@@ -61,7 +61,7 @@ if (swiperEl && scrollbarEl) {
                                     span.size 0.64 МБ
                         div.swiper-slide
                             div.document
-                                img(src="../../assets/images/document.svg", alt="Документ").icon
+                                img(src="assets/images/document.svg", alt="Документ").icon
                                 span.title Инструкция по установке
                                 div.download
                                     a(href="#").icon
@@ -69,7 +69,7 @@ if (swiperEl && scrollbarEl) {
                                     span.size 0.64 МБ
                         div.swiper-slide
                             div.document
-                                img(src="../../assets/images/document.svg", alt="Документ").icon
+                                img(src="assets/images/document.svg", alt="Документ").icon
                                 span.title Сертификат соответствия
                                 div.download
                                     a(href="#").icon
@@ -77,7 +77,7 @@ if (swiperEl && scrollbarEl) {
                                     span.size 0.64 МБ
                         div.swiper-slide
                             div.document
-                                img(src="../../assets/images/document.svg", alt="Документ").icon
+                                img(src="assets/images/document.svg", alt="Документ").icon
                                 span.title Сертификат соответствия
                                 div.download
                                     a(href="#").icon
