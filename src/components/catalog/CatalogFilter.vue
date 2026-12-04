@@ -193,6 +193,7 @@ filterOpen.addEventListener('click', event => { filterContent.classList.add('ope
 
 <style lang="sass" scoped>
     div.filter
+        position: relative
         display: grid
         grid-gap: 20px
         transition: opacity 0.3s
@@ -221,6 +222,9 @@ filterOpen.addEventListener('click', event => { filterContent.classList.add('ope
             border: none
             cursor: pointer
             padding: 0
+            display: none
+            +s(m)
+                display: block
 
             img.closeIcon
                 width: 20px
