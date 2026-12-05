@@ -143,6 +143,8 @@ window.addEventListener('openKpModal', () => {
                         a
                             color: #01579b
                             text-decoration: underline
+                            &:hover
+                                text-decoration: none
 
             button.submit
                 height: 48px

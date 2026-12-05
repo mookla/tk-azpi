@@ -2,6 +2,26 @@
 import Header from 'components/Header.vue'
 import Footer from 'components/Footer.vue'
 import Modal from 'components/Modal.vue'
+
+// Копирование артикула в буфер обмена при клике на иконку с data-article
+document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-article]');
+    if (!copyBtn) return;
+
+    const article = copyBtn.dataset.article;
+    if (!article) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    navigator.clipboard.writeText(article).then(() => {
+        copyBtn.classList.add('copied');
+        clearTimeout(copyBtn.copyTimer);
+        copyBtn.copyTimer = setTimeout(() => {
+            copyBtn.classList.remove('copied');
+        }, 1500);
+    });
+});
 </script>
 
 <template lang="pug">

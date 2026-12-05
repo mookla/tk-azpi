@@ -33,6 +33,15 @@ document.querySelectorAll('.product_card').forEach(card => {
         }));
     });
 });
+
+// Избранное и сравнение: клик включает/выключает активное состояние
+document.querySelectorAll('.product_card .controls > div').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        btn.classList.toggle('active');
+    });
+});
  })();
 
 // Компонент: src\components\ProductSwiper.vue
@@ -174,10 +183,12 @@ window.addEventListener('openQuickBuy', (e) => {
         const articleEl = modal.querySelector('span.articleText');
         const priceEl = modal.querySelector('span.productPrice');
         const imgEl = modal.querySelector('img.productImg');
+        const articleIcon = modal.querySelector('.articleIcon');
         if (nameEl) nameEl.textContent = data.name || '';
         if (articleEl) articleEl.textContent = data.article || '';
         if (priceEl) priceEl.textContent = data.price || '';
         if (imgEl) imgEl.src = data.img || '';
+        if (articleIcon) articleIcon.dataset.article = data.article || '';
     }
 
     modal.classList.add('visible');
@@ -228,4 +239,27 @@ allModals.forEach(modal => {
 });
 
 
+ })();
+
+// Компонент: src\Layout.vue
+(function() { 
+// Копирование артикула в буфер обмена при клике на иконку с data-article
+document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-article]');
+    if (!copyBtn) return;
+
+    const article = copyBtn.dataset.article;
+    if (!article) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    navigator.clipboard.writeText(article).then(() => {
+        copyBtn.classList.add('copied');
+        clearTimeout(copyBtn.copyTimer);
+        copyBtn.copyTimer = setTimeout(() => {
+            copyBtn.classList.remove('copied');
+        }, 1500);
+    });
+});
  })();

@@ -18,7 +18,7 @@ new Swiper(mainSwiper, {
                 h1= title
                 p Комплексное снабжение торгующих организаций и дизельных сервисов топливной арматурой и запчастями для автомобилей Российского и Европейского производства
             div.buttons
-                a(href="#").button.blue(onclick="window.dispatchEvent(new CustomEvent('openKpModal'))") Запросить КП
+                a.button.blue(href="#" onclick="window.dispatchEvent(new CustomEvent('openKpModal'))") Запросить КП
                 a(href="#").button Скачать каталог
                     img(src="assets/images/download.svg", alt="Скачать каталог")
                 a(href="#").button Подобрать оборудование

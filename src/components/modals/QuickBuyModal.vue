@@ -10,10 +10,12 @@ window.addEventListener('openQuickBuy', (e) => {
         const articleEl = modal.querySelector('span.articleText');
         const priceEl = modal.querySelector('span.productPrice');
         const imgEl = modal.querySelector('img.productImg');
+        const articleIcon = modal.querySelector('.articleIcon');
         if (nameEl) nameEl.textContent = data.name || '';
         if (articleEl) articleEl.textContent = data.article || '';
         if (priceEl) priceEl.textContent = data.price || '';
         if (imgEl) imgEl.src = data.img || '';
+        if (articleIcon) articleIcon.dataset.article = data.article || '';
     }
 
     modal.classList.add('visible');
@@ -33,7 +35,8 @@ window.addEventListener('openQuickBuy', (e) => {
                 div.productInfo
                     span.productName
                     span.productArticle
-                        img(src="assets/images/copy_2.svg", alt="").articleIcon
+                        span.articleIcon(data-article="")
+                            include ../../assets/images/copy_2.svg
                         div.subtext
                             span Артикул: 
                             span.articleText
@@ -153,9 +156,20 @@ window.addEventListener('openQuickBuy', (e) => {
                     font-size: 14px
                     color: #778493
 
-                    img.articleIcon
+                    .articleIcon
+                        display: inline-flex
+                        align-items: center
                         width: 19px
                         height: 19px
+                        color: #778493
+                        cursor: pointer
+                        transition: color 0.3s
+
+                        &:hover
+                            color: #1B2932
+
+                        &.copied
+                            color: #059d89
 
 
             span.productPrice
@@ -215,6 +229,8 @@ window.addEventListener('openQuickBuy', (e) => {
                         a
                             color: #01579b
                             text-decoration: underline
+                            &:hover
+                                text-decoration: none
 
             button.submit
                 height: 48px

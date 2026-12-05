@@ -45,15 +45,15 @@ if (Swiper) {
                     div.swiper-slide
                         img(src="assets/images/product.webp", alt="Вид 1")
                     div.swiper-slide
-                        img(src="assets/images/category_1.webp", alt="Вид 2")
+                        img(src="assets/images/product.webp", alt="Вид 2")
                     div.swiper-slide
-                        img(src="assets/images/category_2.webp", alt="Вид 3")
+                        img(src="assets/images/product.webp", alt="Вид 3")
                     div.swiper-slide
                         img(src="assets/images/product.webp", alt="Вид 1")
                     div.swiper-slide
-                        img(src="assets/images/category_1.webp", alt="Вид 2")
+                        img(src="assets/images/product.webp", alt="Вид 2")
                     div.swiper-slide
-                        img(src="assets/images/category_2.webp", alt="Вид 3")
+                        img(src="assets/images/product.webp", alt="Вид 3")
             div.swiper-scrollbar-custom
         div.thumbs
             div.thumbs-wrap
@@ -62,15 +62,15 @@ if (Swiper) {
                         div.swiper-slide
                             img(src="assets/images/product.webp", alt="Вид 1")
                         div.swiper-slide
-                            img(src="assets/images/category_1.webp", alt="Вид 2")
+                            img(src="assets/images/product.webp", alt="Вид 2")
                         div.swiper-slide
-                            img(src="assets/images/category_2.webp", alt="Вид 3")
+                            img(src="assets/images/product.webp", alt="Вид 3")
                         div.swiper-slide
                             img(src="assets/images/product.webp", alt="Вид 1")
                         div.swiper-slide
-                            img(src="assets/images/category_1.webp", alt="Вид 2")
+                            img(src="assets/images/product.webp", alt="Вид 2")
                         div.swiper-slide
-                            img(src="assets/images/category_2.webp", alt="Вид 3")
+                            img(src="assets/images/product.webp", alt="Вид 3")
                 div.arrows
                     div.nav-prev: img(src="assets/images/swiper_arrow.svg", alt="Назад")
                     div.nav-next: img(src="assets/images/swiper_arrow.svg", alt="Вперед")

@@ -1,19 +1,4 @@
 <script>
-document.querySelectorAll('[data-article]').forEach(copyBtn => {
-    copyBtn.addEventListener('click', () => {
-        const article = copyBtn.dataset.article;
-        if (article) {
-            navigator.clipboard.writeText(article).then(() => {
-                const originalSrc = copyBtn.src;
-                copyBtn.src = 'assets/images/copy.svg';
-                setTimeout(() => {
-                    copyBtn.src = originalSrc;
-                }, 1500);
-            });
-        }
-    });
-});
-
 document.querySelectorAll('.read-more-btn').forEach(btn => {
     btn.addEventListener('click', () => {
         const desc = btn.closest('.description');
@@ -22,6 +7,17 @@ document.querySelectorAll('.read-more-btn').forEach(btn => {
         const isExpanded = btn.classList.toggle('expanded');
         text.classList.toggle('expanded', isExpanded);
         btn.textContent = isExpanded ? 'Свернуть' : 'Читать далее';
+    });
+});
+
+// Кнопки сравнения и избранного: клик переключает активное состояние и текст
+document.querySelectorAll('.info .compare, .info .favourite').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const isActive = btn.classList.toggle('active');
+        const label = btn.querySelector('span');
+        if (label) {
+            label.textContent = isActive ? label.dataset.active : label.dataset.default;
+        }
     });
 });
 
@@ -58,15 +54,16 @@ if (info) {
                 b 124 шт
             h1 Распылитель форсунки АЗПИ-123
             div.article
-                img(src="assets/images/copy_2.svg", alt="Копировать", data-article="NS01-10812")
+                span.copy-icon(data-article="NS01-10812")
+                    include ../../assets/images/copy_2.svg
                 span Арт:
                 span NS01-10812
             div.compare 
                 include ../../assets/images/compare.svg
-                span В сравнение
+                span(data-default="В сравнение", data-active="В сравнении") В сравнение
             div.favourite 
                 include ../../assets/images/favourite.svg
-                span В избранное
+                span(data-default="В избранное", data-active="В избранном") В избранное
         div.description
             span.title Описание
             p.desc-text Распылитель АЗПИ-123 предназначен для установки в форсунки топливных систем Common Rail. Деталь обеспечивает точное дозирование и распыление топлива, помогая поддерживать стабильную работу двигателя. Перед покупкой рекомендуется проверить совместимость по OEM-номеру. Распылитель АЗПИ-123 предназначен для установки в форсунки топливных систем Common Rail. Деталь обеспечивает точное дозирование и распыление топлива, помогая поддерживать стабильную работу двигателя. Перед покупкой рекомендуется проверить совместимость по OEM-номеру.
@@ -161,10 +158,20 @@ if (info) {
                     font-weight: 400
                     font-size: 14px
                     color: #778493
-                img
+                .copy-icon
+                    display: inline-flex
+                    align-items: center
                     width: 19px
                     height: 19px
+                    color: #778493
                     cursor: pointer
+                    transition: color 0.3s
+
+                    &:hover
+                        color: #1B2932
+
+                    &.copied
+                        color: #059d89
 
             div.compare
                 grid-area: Compare
@@ -181,6 +188,8 @@ if (info) {
                 cursor: pointer
                 transition: color 0.3s
                 &:hover
+                    color: #059d89
+                &.active
                     color: #059d89
 
                 svg

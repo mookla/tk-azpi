@@ -37,6 +37,30 @@ document.querySelectorAll('.select').forEach(select => {
         })
     })
 })
+
+// Сортировка: клик добавляет активный класс, повторный клик отражает иконку по вертикали
+document.querySelectorAll('.sort-choice .item').forEach(item => {
+    item.addEventListener('click', () => {
+        if (item.classList.contains('active')) {
+            // второй клик по активному элементу — меняем направление сортировки
+            item.classList.toggle('reversed')
+        } else {
+            document.querySelectorAll('.sort-choice .item').forEach(el => {
+                el.classList.remove('active', 'reversed')
+            })
+            item.classList.add('active')
+        }
+    })
+})
+
+// закрываем селект при клике вне его области
+document.addEventListener('click', e => {
+    if (!e.target.closest('.select')) {
+        document.querySelectorAll('.select.opened').forEach(item => {
+            item.classList.remove('opened')
+        })
+    }
+})
 </script>
 
 <template lang="pug">
@@ -187,6 +211,7 @@ document.querySelectorAll('.select').forEach(select => {
             div.list
                 display: grid
                 grid-template-columns: repeat(3, 1fr)
+                grid-auto-rows: 1fr
                 grid-gap: 20px
                 +s(m)
                     grid-template-columns: repeat(2, 1fr)
@@ -288,6 +313,7 @@ document.querySelectorAll('.select').forEach(select => {
                         line-height: 130%
                         color: #000
                     div.item
+                        cursor: pointer
                         display: grid
                         grid-auto-flow: column
                         grid-auto-columns: max-content
@@ -301,6 +327,7 @@ document.querySelectorAll('.select').forEach(select => {
                             opacity: 0.5
                         img
                             display: none
+                            transition: transform 0.3s
                         &.active
                             span
                                 font-weight: 500
@@ -308,6 +335,9 @@ document.querySelectorAll('.select').forEach(select => {
                                 opacity: 1
                             img
                                 display: block
+                        &.reversed
+                            img
+                                transform: scaleY(-1)
                 div.filter
                     cursor: pointer
                     display: none

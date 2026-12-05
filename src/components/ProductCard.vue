@@ -32,6 +32,15 @@ document.querySelectorAll('.product_card').forEach(card => {
         }));
     });
 });
+
+// Избранное и сравнение: клик включает/выключает активное состояние
+document.querySelectorAll('.product_card .controls > div').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        btn.classList.toggle('active');
+    });
+});
 </script>
 
 <template lang="pug">
@@ -50,7 +59,8 @@ document.querySelectorAll('.product_card').forEach(card => {
         h3= name
         div.article
             span= 'Арт: ' + article
-            img(src="assets/images/copy.svg", alt=article, data-article=article)
+            span.copy-icon(data-article=article)
+                include ../assets/images/copy.svg
         div.description
             div.oem
                 span ОЕМ-номера/кросс-коды:
@@ -59,7 +69,7 @@ document.querySelectorAll('.product_card').forEach(card => {
                     span.item= oem2
                 div.analog 
                     img(src="assets/images/analog_arrow.svg", alt="Аналог: " + analog)
-                    span Аналог: = analog
+                    span= 'Аналог: ' + analog
             span.description= description
         span.price= price
         div.in-stock 
@@ -75,7 +85,9 @@ document.querySelectorAll('.product_card').forEach(card => {
 
 <style lang="sass" scoped>
     a.product_card
-        display: grid
+        display: flex
+        flex-direction: column
+        height: 100%
         padding: 20px
         padding-bottom: 15px
         border-radius: 20px
@@ -130,6 +142,7 @@ document.querySelectorAll('.product_card').forEach(card => {
                 grid-gap: 5px
                 z-index: 1
                 div
+                    cursor: pointer
                     display: grid
                     align-items: center
                     justify-items: center
@@ -137,11 +150,21 @@ document.querySelectorAll('.product_card').forEach(card => {
                     border-radius: 5px
                     width: 30px
                     height: 30px
+                    transition: all 0.3s
                     +s(m)
                         width: 20px
                         height: 20px
+                    svg
+                        opacity: 0.5
+                        transition: opacity 0.3s
                     &:hover
                         border-color: #059D89
+                    &.active
+                        background: #059d89
+                        border-color: #059d89
+                        color: #fff
+                        svg
+                            opacity: 1
             img
                 position: absolute
                 top: 0
@@ -165,6 +188,19 @@ document.querySelectorAll('.product_card').forEach(card => {
                 line-height: 130%
                 color: #b8b8b8
                 +f(10px, 12px)
+
+            .copy-icon
+                display: inline-flex
+                align-items: center
+                color: #b8b8b8
+                cursor: pointer
+                transition: color 0.3s
+
+                &:hover
+                    color: #1B2932
+
+                &.copied
+                    color: #059d89
         div.description
             // max-height: 0
             // overflow: hidden
@@ -238,6 +274,7 @@ document.querySelectorAll('.product_card').forEach(card => {
                 opacity: 1
         span.price
             display: grid
+            margin-top: auto
             margin-bottom: 4px
             font-weight: 600
             color: #000
