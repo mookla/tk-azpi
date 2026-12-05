@@ -171,7 +171,12 @@ if (Swiper) {
                 cursor: pointer
                 z-index: 2
                 box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1)
+                transition: all 0.3s
                 pointer-events: auto
+
+                &:hover
+                    box-shadow: 0 5px 30px 0 rgba(0, 0, 0, 0.15)
+
                 img
                     width: 16px
                     height: 16px

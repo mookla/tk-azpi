@@ -84,9 +84,13 @@
                 font-size: 16px
                 letter-spacing: 0.01em
                 cursor: pointer
+                transition: all 0.3s
                 +s(m)
                     width: 48px
                     padding: 0
+
+                &:hover
+                    background: #1B2932
 
                 img
                     display: none

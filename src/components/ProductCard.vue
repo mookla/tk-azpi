@@ -1,15 +1,4 @@
 <script>
-const props = {
-    name: { type: String, default: 'Распылитель форсунки АЗПИ-123' },
-    article: { type: String, default: 'NS01-10812' },
-    price: { type: String, default: 'от 14 484 ₽' },
-    stock: { type: String, default: '124' },
-    oem1: { type: String, default: 'Bosch: 0 445 110 123' },
-    oem2: { type: String, default: 'Denso: 095000-1230' },
-    analog: { type: String, default: 'АЗПИ-123' },
-    description: { type: String, default: 'Высокоточный элемент топливной системы, обеспечивающий оптимальный расход топлива' }
-};
-
 document.querySelectorAll('.product_card').forEach(card => {
     const quickBuyBtn = card.querySelector('button:last-child');
     if (!quickBuyBtn) return;
@@ -44,47 +33,55 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
 </script>
 
 <template lang="pug">
-    a(href="").product_card
-        div.preview
-            div.tags
-                span.hit Хит
-                span.new Новинка
-                span.import Импортозамещение Bosch
-            div.controls
-                div.favourite
-                    include ../assets/images/favourite.svg
-                div.compare
-                    include ../assets/images/compare.svg
-            img(src="assets/images/product.webp", alt=name)
-        h3= name
+    div.product_card
+        a(href="").card_link
+            div.preview
+                div.tags
+                    span.hit Хит
+                    span.new Новинка
+                    span.import Импортозамещение Bosch
+                div.controls
+                    div.favourite
+                        include ../assets/images/favourite.svg
+                    div.compare
+                        include ../assets/images/compare.svg
+                img(src="assets/images/product.webp", alt=name)
+            h3= name
         div.article
             span= 'Арт: ' + article
             span.copy-icon(data-article=article)
                 include ../assets/images/copy.svg
-        div.description
-            div.oem
-                span ОЕМ-номера/кросс-коды:
-                div.list
-                    span.item= oem1
-                    span.item= oem2
-                div.analog 
-                    img(src="assets/images/analog_arrow.svg", alt="Аналог: " + analog)
-                    span= 'Аналог: ' + analog
-            span.description= description
         span.price= price
-        div.in-stock 
-            span В наличии на складе в Барнауле
-            b 124 шт
+        div.in-stock
+            span В наличии на складе в Барнауле
+            b 124 шт
         div.buttons
-            button 
-                img(src="assets/images/cart.svg", alt="В корзину")
-                span В корзину
             button
-                span Купить в 1 клик
+                img(src="assets/images/cart.svg", alt="В корзину")
+                span В корзину
+            button
+                span Купить в 1 клик
+        div.details
+            div.details_inner
+                div.description
+                    div.oem
+                        span ОЕМ-номера/кросс-коды:
+                        div.list
+                            span.item= oem1
+                            span.item= oem2
+                        div.analog
+                            img(src="assets/images/analog_arrow.svg", alt="Аналог: " + analog)
+                            span Аналог: #[a(href="")= analog] 
+                    span.description= description
 </template>
 
 <style lang="sass" scoped>
-    a.product_card
+    a.card_link
+        display: block
+        color: inherit
+        text-decoration: none
+
+    div.product_card
         display: flex
         flex-direction: column
         height: 100%
@@ -92,6 +89,9 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
         padding-bottom: 15px
         border-radius: 20px
         background: #fff
+        position: relative
+        z-index: 1
+        transition: box-shadow 0.3s ease, z-index 0s linear 0.4s, border-bottom-left-radius 0.3s ease 0.4s, border-bottom-right-radius 0.3s ease 0.4s
         +s(m)
             padding: 15px
             border-radius: 15px
@@ -201,34 +201,56 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
 
                 &.copied
                     color: #059d89
-        div.description
-            // max-height: 0
-            // overflow: hidden
-            // opacity: 0
-            transition: max-height 0.4s ease, opacity 0.3s ease
-            margin-top: 10px
-            margin-bottom: 16px
+        div.details
+            position: absolute
+            top: 100%
+            left: 0
+            right: 0
+            display: grid
+            grid-template-rows: 0fr
+            transition: grid-template-rows 0.4s ease
+            background: #fff
+            border-radius: 0 0 20px 20px
             +s(m)
-                margin-bottom: 10px
-
-            div.oem
-                display: grid
-                grid-gap: 5px
-                border-top: 1px solid #b8b8b84d
-                border-bottom: 1px solid #b8b8b84d
+                position: static
+                display: block
+                order: 4
+                margin-top: 10px
+                background: none
+                border-radius: 0
                 padding-top: 10px
-                padding-bottom: 16px
-                margin-bottom: 10px
+
+            div.details_inner
+                overflow: hidden
+                min-height: 0
+
+            div.description
+                padding: 0 20px 18px
+                opacity: 0
+                transition: opacity 0.3s ease
+
                 +s(m)
-                    grid-gap: 3px
-                    padding-top: 8px
-                    padding-bottom: 8px
-                    margin-bottom: 8px
-                span
-                    font-size: 12px
-                    color: #b8b8b8
+                    padding: 0
+                    opacity: 1
+
+                div.oem
+                    display: grid
+                    grid-gap: 5px
+                    border-top: 1px solid #b8b8b84d
+                    border-bottom: 1px solid #b8b8b84d
+                    padding-top: 10px
+                    padding-bottom: 12px
+                    margin-bottom: 10px
                     +s(m)
-                        font-size: 10px
+                        grid-gap: 3px
+                        padding-top: 8px
+                        padding-bottom: 8px
+                        margin-bottom: 8px
+                    span
+                        font-size: 12px
+                        color: #b8b8b8
+                        +s(m)
+                            font-size: 10px
 
                 div.list
                     display: flex
@@ -253,7 +275,8 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
                                 background: black
                                 +s(s)
                                     display: none
-                div.analog 
+
+                div.analog
                     display: flex
                     align-items: center
                     gap: 7px
@@ -264,14 +287,25 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
                         color: #01579b
                         +f(10px, 12px)
 
-            span.description
-                color: #000
-                +f(10px, 12px)
+                span.description
+                    color: #000
+                    +f(10px, 12px)
 
-        &:hover
-            div.description
-                max-height: 300px
-                opacity: 1
+        @media (hover: hover) and (min-width: 961px)
+            &:hover,
+            &:focus-within
+                z-index: 50
+                box-shadow: 0 14px 30px rgba(27, 41, 50, 0.14)
+                border-bottom-left-radius: 0
+                border-bottom-right-radius: 0
+                transition: box-shadow 0.3s ease, border-bottom-left-radius 0.2s ease, border-bottom-right-radius 0.2s ease
+
+                div.details
+                    grid-template-rows: 1fr
+                    box-shadow: 0 14px 30px rgba(27, 41, 50, 0.14)
+
+                    div.description
+                        opacity: 1
         span.price
             display: grid
             margin-top: auto
@@ -279,6 +313,10 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
             font-weight: 600
             color: #000
             +f(14px, 20px)
+
+            +s(m)
+                order: 5
+                margin-top: 14px
 
         div.in-stock
             color: #107110
@@ -290,6 +328,7 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
             +s(m)
                 padding-bottom: 8px
                 margin-bottom: 10px
+                order: 6
             &:before
                 content: ''
                 display: inline-block
@@ -315,6 +354,9 @@ document.querySelectorAll('.product_card .controls > div').forEach(btn => {
             grid-gap: 10px
             +s(s)
                 grid-template-columns: 1fr
+
+            +s(m)
+                order: 7
 
             button:first-child
                 cursor: pointer

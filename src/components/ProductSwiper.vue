@@ -12,6 +12,7 @@ document.querySelectorAll('section.products').forEach(section => {
     new Swiper(swiperEl, {
         slidesPerView: 4,
         spaceBetween: 20,
+        watchSlidesProgress: true,
         navigation: {
             prevEl: navPrev,
             nextEl: navNext
@@ -94,6 +95,9 @@ document.querySelectorAll('section.products').forEach(section => {
             margin-top: 50px
             margin-bottom: 50px
 
+        &:hover
+            z-index: 1
+
         div.container
             display: grid
             grid-gap: 20px
@@ -126,7 +130,16 @@ document.querySelectorAll('section.products').forEach(section => {
 
         div.swiper
             width: 100%
-            overflow: hidden
+            overflow: visible
+            min-width: 0
+
+            div.swiper-slide
+                opacity: 1
+                transition: opacity 0.3s
+
+            div.swiper-slide:not(.swiper-slide-visible)
+                opacity: 0
+                pointer-events: none
 
         div.swiper-scrollbar-custom
             margin-top: 20px

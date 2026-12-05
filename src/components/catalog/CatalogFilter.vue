@@ -223,8 +223,12 @@ filterOpen.addEventListener('click', event => { filterContent.classList.add('ope
             cursor: pointer
             padding: 0
             display: none
+            transition: opacity 0.3s
             +s(m)
                 display: block
+
+            &:hover
+                opacity: 0.6
 
             img.closeIcon
                 width: 20px
@@ -416,4 +420,9 @@ filterOpen.addEventListener('click', event => { filterContent.classList.add('ope
             line-height: 130%
             letter-spacing: 0.01em
             color: #fff
+            cursor: pointer
+            transition: all 0.3s
+
+            &:hover
+                background: #1B2932
 </style>

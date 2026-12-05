@@ -94,9 +94,13 @@ window.addEventListener('openQuickBuy', (e) => {
             border: none
             cursor: pointer
             padding: 0
+            transition: opacity 0.3s
             +s(m)
                 top: 20px
                 right: 20px
+
+            &:hover
+                opacity: 0.6
 
             img.closeIcon
                 width: 20px
@@ -249,7 +253,7 @@ window.addEventListener('openQuickBuy', (e) => {
                 +s(m)
                     height: 40px
                 &:hover
-                    background: #01579B
+                    background: #1B2932
 
         div.successState
             display: none

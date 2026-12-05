@@ -141,9 +141,13 @@ uploadInput?.addEventListener('change', () => {
             border: none
             cursor: pointer
             padding: 0
+            transition: opacity 0.3s
             +s(m)
                 top: 20px
                 right: 20px
+
+            &:hover
+                opacity: 0.6
 
             img.closeIcon
                 width: 20px
@@ -303,6 +307,8 @@ uploadInput?.addEventListener('change', () => {
             line-height: 130%
             letter-spacing: 0.01em
             color: #fff
+            transition: background 0.3s
+
             &:hover
                 background: #1B2932
 

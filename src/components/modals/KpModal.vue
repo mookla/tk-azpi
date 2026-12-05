@@ -72,9 +72,13 @@ window.addEventListener('openKpModal', () => {
             border: none
             cursor: pointer
             padding: 0
+            transition: opacity 0.3s
             +s(m)
                 top: 20px
                 right: 20px
+
+            &:hover
+                opacity: 0.6
 
             img.closeIcon
                 width: 20px
@@ -161,7 +165,7 @@ window.addEventListener('openKpModal', () => {
                 margin-top: 10px
                 padding: 11px 26px
                 &:hover
-                    background: #01579B
+                    background: #1B2932
 
             textarea
                 width: 100%

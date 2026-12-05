@@ -1,16 +1,5 @@
 // Компонент: src\components\ProductCard.vue
 (function() { 
-const props = {
-    name: { type: String, default: 'Распылитель форсунки АЗПИ-123' },
-    article: { type: String, default: 'NS01-10812' },
-    price: { type: String, default: 'от 14 484 ₽' },
-    stock: { type: String, default: '124' },
-    oem1: { type: String, default: 'Bosch: 0 445 110 123' },
-    oem2: { type: String, default: 'Denso: 095000-1230' },
-    analog: { type: String, default: 'АЗПИ-123' },
-    description: { type: String, default: 'Высокоточный элемент топливной системы, обеспечивающий оптимальный расход топлива' }
-};
-
 document.querySelectorAll('.product_card').forEach(card => {
     const quickBuyBtn = card.querySelector('button:last-child');
     if (!quickBuyBtn) return;
@@ -57,6 +46,7 @@ document.querySelectorAll('section.products').forEach(section => {
     new Swiper(swiperEl, {
         slidesPerView: 4,
         spaceBetween: 20,
+        watchSlidesProgress: true,
         navigation: {
             prevEl: navPrev,
             nextEl: navNext

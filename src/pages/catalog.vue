@@ -116,7 +116,7 @@ document.addEventListener('click', e => {
                 div.list
                     ProductCard(name='Распылитель форсунки АЗПИ-123', article='NS01-10812', price='от 14 484 ₽', stock='124', oem1='Bosch: 0 445 110 123', oem2='Denso: 095000-1230', analog='АЗПИ-123', description='Высокоточный элемент топливной системы, обеспечивающий оптимальный расход топлива')
                     ProductCard(name='Форсунка впрыска АЗПИ-200', article='NS02-10813', price='от 12 890 ₽', stock='86', oem1='Bosch: 0 447 020 321', oem2='Siemens: VDO 0281000-321', analog='АЗПИ-200', description='Топливная форсунка высокого давления для дизельных двигателей')
-                    ProductCard(name='Насос топливный АЗПИ-305', article='NS03-10814', price='от 18 750 ₽', stock='42', oem1='Bosch: 0 445 110 456', oem2='Denso: 095000-4560', analog='АЗПИ-305', description='Топливный насос высокого давления с электронной регулировкой')
+                    ProductCard(name='Насос топливный АЗПИ-305', article='NS03-10814', price='По запросу', stock='42', oem1='Bosch: 0 445 110 456', oem2='Denso: 095000-4560', analog='АЗПИ-305', description='Топливный насос высокого давления с электронной регулировкой')
                     ProductCard(name='Регулятор давления АЗПИ-150', article='NS04-10815', price='от 9 320 ₽', stock='210', oem1='Bosch: 0 445 110 789', oem2='Continental: CR1 0281000-789', analog='АЗПИ-150', description='Регулятор давления топлива с обратной подачей')
                     ProductCard(name='Форсунка АЗПИ-410 Common Rail', article='NS05-10816', price='от 22 100 ₽', stock='67', oem1='Bosch: 0 447 020 654', oem2='Denso: 095000-6540', analog='АЗПИ-410', description='Форсунка системы Common Rail для грузовых автомобилей')
                     ProductCard(name='Топливный фильтр АЗПИ-500', article='NS06-10817', price='от 5 640 ₽', stock='340', oem1='Bosch: 1 987 432 100', oem2='Mann: WK 820/1', analog='АЗПИ-500', description='Фильтр очистки топлива тонкой фильтрации')
@@ -211,7 +211,7 @@ document.addEventListener('click', e => {
             div.list
                 display: grid
                 grid-template-columns: repeat(3, 1fr)
-                grid-auto-rows: 1fr
+                grid-auto-rows: max-content
                 grid-gap: 20px
                 +s(m)
                     grid-template-columns: repeat(2, 1fr)
